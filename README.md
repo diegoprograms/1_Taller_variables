@@ -18,10 +18,15 @@ El grupo simulará un diagnóstico ambiental de un punto de monitoreo, como un p
 
 ### Roles del grupo
 - **Líder:** crea el repositorio, organiza la estructura, registra integrantes, crea su rama, desarrolla su notebook y consolida resultados.
-- **Integrante 1:** variables climáticas.
-- **Integrante 2:** variables del agua.
-- **Integrante 3:** residuos sólidos.
-- **Integrante 4:** cobertura vegetal.
+## Integrantes del grupo
+
+| Nombre del integrante | Rol en el proyecto | Notebook asignado | Rama de trabajo |
+|----------------------|-------------------|------------------|----------------|
+| Nombre Apellido | Líder | lider_resumen.ipynb | rama_lider |
+| Nombre Apellido | Variables climáticas | clima.ipynb | rama_clima |
+| Nombre Apellido | Variables del agua | agua.ipynb | rama_agua |
+| Nombre Apellido | Residuos sólidos | residuos.ipynb | rama_residuos |
+| Nombre Apellido | Cobertura vegetal | vegetacion.ipynb | rama_vegetacion |
 
 ### Estructura del repositorio
 - `notebooks/`: notebooks del proyecto.
